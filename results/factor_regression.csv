@@ -1,0 +1,7 @@
+strategy,alpha_market_only,t_alpha_market_only,alpha,t_alpha,market_exposure,size_exposure,t_size,r_squared
+Momentum 12-1,8.125,1.554,3.499,0.9,0.934,0.66,6.836,0.829
+Momentum 6m,6.973,1.384,2.399,0.609,0.992,0.652,5.767,0.815
+Low volatility,1.953,1.041,2.398,1.313,0.829,-0.064,-1.301,0.898
+Fixed 50/50 mix,6.274,1.818,4.763,1.485,0.879,0.215,2.378,0.821
+Regime-aware mix,4.924,1.626,4.284,1.546,0.814,0.091,1.528,0.819
+Regime-aware with cash rule,0.964,0.287,0.439,0.138,0.683,0.075,1.055,0.717

@@ -1,0 +1,5 @@
+regime,Momentum 12-1,Momentum 6m,Low volatility,Fixed 50/50 mix,Regime-aware mix,Regime-aware with cash rule,months
+Calm + falling yields,0.35,-0.12,-0.46,0.25,0.51,0.52,16
+Calm + rising yields,1.61,1.54,0.31,1.05,0.71,0.7,22
+Fearful + falling yields,0.78,0.38,0.11,0.41,-0.11,-0.14,14
+Fearful + rising yields,0.28,0.61,0.01,0.18,0.03,-1.11,32

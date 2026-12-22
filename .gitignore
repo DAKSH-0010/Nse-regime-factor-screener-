@@ -1,0 +1,7 @@
+# Downloaded prices and large working files: rebuilt by the scripts, not published
+data/raw/
+data/interim/
+
+__pycache__/
+.pytest_cache/
+.venv/
