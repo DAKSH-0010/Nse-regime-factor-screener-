@@ -4,6 +4,8 @@
 
 Not in this test. From January 2020 to December 2026, the regime-switching portfolio returned 18.7% a year after trading costs, against 20.9% for a fixed 50/50 mix. Both beat the NIFTY 500 Total Return Index (14.6%), but neither edge is statistically proven.
 
+**[Open the live dashboard](https://jawhdcte6x9ejrrh4cjhwv.streamlit.app/)** (if it is asleep, click "Yes, get this app back up!" and wait a moment)
+
 ![Growth of ₹100 in each strategy](results/growth_of_100.png)
 
 | Strategy | Return a year | Sharpe ratio | Worst fall | ₹100 became |
