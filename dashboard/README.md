@@ -22,7 +22,7 @@ streamlit run app.py
 ## Files
 
 - `app.py` starts the app and lists the pages.
-- `common.py` loads the data and calculates return, volatility, Sharpe ratio and worst fall.
+- `shared.py` loads the data and calculates return, volatility, Sharpe ratio and worst fall.
 - `views/` holds one file per page.
 - `data/` holds the backtest's results and the stock scores.
 - `tests/` checks the pages. Run it with `pip install pytest` and `python -m pytest`.

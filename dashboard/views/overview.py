@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
 
-from common import (
+from shared import (
     FIXED, INDEX, MAIN, REGIME, growth_chart, growth_of_100, load_regression,
     performance_table, show_performance, snapshot_date,
 )

@@ -2,7 +2,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from common import (
+from shared import (
     CASH, FIXED, INDEX, MAIN, REGIME, growth_chart, growth_of_100, load_regression, performance,
     performance_table, pick_run, show_performance, style,
 )

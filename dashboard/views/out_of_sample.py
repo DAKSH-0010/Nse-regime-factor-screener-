@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
 
-from common import FIXED, INDEX, LEARNED, LEARNED_REGIME, growth_chart, load_walk_forward, performance, show_performance
+from shared import FIXED, INDEX, LEARNED, LEARNED_REGIME, growth_chart, load_walk_forward, performance, show_performance
 
 ORDER = [LEARNED, FIXED, LEARNED_REGIME, INDEX]
 returns, weights = load_walk_forward()

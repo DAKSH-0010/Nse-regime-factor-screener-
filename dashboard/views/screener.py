@@ -1,7 +1,7 @@
 import plotly.graph_objects as go
 import streamlit as st
 
-from common import (
+from shared import (
     COLOURS, FIXED, LOW_VOL, MAIN, MOMENTUM, MOMENTUM_WEIGHT, REGIME, load_meta,
     load_regimes, load_screener, snapshot_date, style,
 )

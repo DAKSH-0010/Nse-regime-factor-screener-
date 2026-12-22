@@ -9,7 +9,7 @@ from streamlit.testing.v1 import AppTest
 
 ROOT = Path(__file__).parents[1]
 sys.path.insert(0, str(ROOT))
-import common  # noqa: E402
+import shared  # noqa: E402
 
 
 @pytest.mark.parametrize("page", ["overview", "screener", "regimes", "robustness", "out_of_sample"])
@@ -18,7 +18,7 @@ def test_page_runs(page):
 
 
 def test_every_run_has_84_months():
-    sizes = common.load_returns().groupby(["strategy", "buffer", "cost_x", "regime_def"]).size()
+    sizes = shared.load_returns().groupby(["strategy", "buffer", "cost_x", "regime_def"]).size()
     assert len(sizes) == 26 and (sizes == 84).all()
 
 
@@ -31,7 +31,7 @@ def test_screener_search_and_empty_result():
     assert not app.exception and len(app.info) == 1
 
 
-@pytest.mark.parametrize("strategy", common.MAIN)
+@pytest.mark.parametrize("strategy", shared.MAIN)
 def test_screener_strategies(strategy):
     app = AppTest.from_file(str(ROOT / "views/screener.py"), default_timeout=30).run()
     app.selectbox[0].set_value(strategy).run()
@@ -50,11 +50,11 @@ def test_robustness_settings(cost_x, buffer):
 
 def test_snapshot_matches_meta():
     meta = json.loads((ROOT / "data/meta.json").read_text())
-    assert len(common.load_screener()) == meta["eligible"]
-    assert common.load_returns()["date"].max() == pd.Timestamp(meta["snapshot"])
+    assert len(shared.load_screener()) == meta["eligible"]
+    assert shared.load_returns()["date"].max() == pd.Timestamp(meta["snapshot"])
 
 
 def test_walk_forward_covers_48_months():
-    returns, weights = common.load_walk_forward()
+    returns, weights = shared.load_walk_forward()
     assert returns.shape == (48, 4) and not returns.isna().any().any()
     assert sorted(weights["year"].unique()) == [2023, 2024, 2025, 2026]

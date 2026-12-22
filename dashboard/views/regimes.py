@@ -2,7 +2,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from common import MAIN, MOMENTUM, LOW_VOL, MOMENTUM_WEIGHT, load_regimes, pick_run, style
+from shared import MAIN, MOMENTUM, LOW_VOL, MOMENTUM_WEIGHT, load_regimes, pick_run, style
 
 regimes = load_regimes()
 latest = regimes.iloc[-1]
