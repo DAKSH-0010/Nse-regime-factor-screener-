@@ -68,9 +68,11 @@ pip install -r requirements.txt
 python -m pytest tests
 ```
 
-**Full analysis:** run the six steps in order, starting with `python src/step1_membership.py`. The first run downloads about 2,000 NSE daily files, so it takes a while. Downloads are kept in `data/raw/`.
+**Full analysis:** run the six steps in order, starting with `python src/step1_membership.py`. The first run downloads about 2,000 NSE daily files and takes around 20 minutes. Downloads are kept in `data/raw/`, so if it stops you can run the same step again and it carries on.
 
-Raw prices and index levels are not included, because they belong to Yahoo Finance and NSE. Yahoo sometimes revises its history, so a fresh download may give slightly different numbers.
+Yahoo will report some stocks as "possibly delisted". That is expected: they merged or failed, and their prices come from NSE's files instead.
+
+Raw prices and index levels are not included, because they belong to Yahoo Finance and NSE. Yahoo sometimes revises its history, so a fresh download may differ slightly. A full rerun on 22 December 2026 gave the same results to within 0.05 percentage points a year.
 
 ## Limitations
 

@@ -81,7 +81,10 @@ def download_nse_day(day):
         "OpnPric": "open", "ClsPric": "close", "PrvsClsgPric": "prev", "TtlTradgVol": "vol"})
     table["sym"] = table["sym"].astype(str).str.strip()
     shares = table[table["ser"].isin(["EQ", "BE", "BZ"])].drop_duplicates("sym")
-    shares[["sym", "isin", "open", "close", "prev", "vol"]].to_csv(path, index=False)
+    # Save under a temporary name first, so an interrupted download never leaves half a file
+    partial = path.with_suffix(".part")
+    shares[["sym", "isin", "open", "close", "prev", "vol"]].to_csv(partial, index=False, compression="gzip")
+    partial.replace(path)
     return True
 
 
