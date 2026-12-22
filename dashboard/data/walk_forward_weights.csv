@@ -1,0 +1,9 @@
+first_test_year,strategy,year,momentum_when_calm,momentum_when_fearful
+2023,Learned mix,2023,0.65,0.65
+2023,Learned mix,2024,0.65,0.65
+2023,Learned mix,2025,0.65,0.65
+2023,Learned mix,2026,0.65,0.65
+2023,Learned calm and fearful mixes,2023,0.65,0.65
+2023,Learned calm and fearful mixes,2024,0.65,0.2
+2023,Learned calm and fearful mixes,2025,0.65,0.65
+2023,Learned calm and fearful mixes,2026,0.65,0.2

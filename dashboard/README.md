@@ -17,6 +17,7 @@ streamlit run app.py
 - **Screener:** stocks ranked by strategy, with sector and company filters.
 - **Regimes:** India VIX, the US 10-year yield and results in each regime.
 - **Robustness:** higher costs, no rank buffer, other regime definitions and the factor regression.
+- **Out of sample:** what happens when past data chooses the weights, tested on 2023 to 2026.
 
 ## Files
 

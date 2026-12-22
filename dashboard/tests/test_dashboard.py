@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT))
 import common  # noqa: E402
 
 
-@pytest.mark.parametrize("page", ["overview", "screener", "regimes", "robustness"])
+@pytest.mark.parametrize("page", ["overview", "screener", "regimes", "robustness", "out_of_sample"])
 def test_page_runs(page):
     assert not AppTest.from_file(str(ROOT / f"views/{page}.py"), default_timeout=30).run().exception
 
@@ -52,3 +52,9 @@ def test_snapshot_matches_meta():
     meta = json.loads((ROOT / "data/meta.json").read_text())
     assert len(common.load_screener()) == meta["eligible"]
     assert common.load_returns()["date"].max() == pd.Timestamp(meta["snapshot"])
+
+
+def test_walk_forward_covers_48_months():
+    returns, weights = common.load_walk_forward()
+    assert returns.shape == (48, 4) and not returns.isna().any().any()
+    assert sorted(weights["year"].unique()) == [2023, 2024, 2025, 2026]

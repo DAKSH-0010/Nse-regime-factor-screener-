@@ -16,6 +16,8 @@ LOW_VOL = "Low volatility"
 REGIME = "Regime-aware mix"
 CASH = "Regime-aware with cash rule"
 INDEX = "NIFTY 500 TRI"
+LEARNED = "Learned mix"
+LEARNED_REGIME = "Learned calm and fearful mixes"
 MAIN = [FIXED, MOMENTUM, LOW_VOL, REGIME]
 
 # Names used in the data files -> names shown on screen
@@ -28,6 +30,8 @@ COLOURS = {
     LOW_VOL: "#00b894",
     REGIME: "#6a4ce2",
     INDEX: "#666666",
+    LEARNED: "#b07d00",
+    LEARNED_REGIME: "#6a4ce2",
 }
 
 # Share given to momentum in each regime; the rest goes to low volatility
@@ -66,6 +70,14 @@ def load_regression():
     df = pd.read_csv(DATA / "factor_regression.csv")
     df["strategy"] = df["strategy"].replace(NAMES)
     return df
+
+
+@st.cache_data
+def load_walk_forward():
+    """Monthly returns by strategy for the test months, and the weights chosen each year."""
+    returns = pd.read_csv(DATA / "walk_forward_returns.csv", parse_dates=["date"])
+    weights = pd.read_csv(DATA / "walk_forward_weights.csv")
+    return returns.pivot(index="date", columns="strategy", values="ret"), weights
 
 
 def snapshot_date():

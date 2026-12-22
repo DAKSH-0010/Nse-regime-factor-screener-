@@ -1,0 +1,193 @@
+first_test_year,strategy,date,regime,ret,cost,turnover
+2023,Fixed 50/50 mix,2023-02-01,Calm + rising yields,-0.05017253,0.00114376,0.17395806
+2023,Fixed 50/50 mix,2023-03-01,Calm + falling yields,-0.01196558,0.00081606,0.12509441
+2023,Fixed 50/50 mix,2023-04-03,Calm + rising yields,0.01899635,0.00117086,0.16233068
+2023,Fixed 50/50 mix,2023-05-02,Calm + falling yields,0.05704217,0.00109269,0.15671909
+2023,Fixed 50/50 mix,2023-06-01,Calm + falling yields,0.02767185,0.00095126,0.16024694
+2023,Fixed 50/50 mix,2023-07-03,Calm + falling yields,0.07275274,0.00109446,0.1684697
+2023,Fixed 50/50 mix,2023-08-01,Calm + rising yields,0.06269494,0.0014957,0.219256
+2023,Fixed 50/50 mix,2023-09-01,Calm + rising yields,0.0281197,0.00082231,0.12665281
+2023,Fixed 50/50 mix,2023-10-03,Calm + rising yields,0.03052216,0.00140499,0.18946776
+2023,Fixed 50/50 mix,2023-11-01,Calm + rising yields,-0.0282002,0.00101111,0.14342167
+2023,Fixed 50/50 mix,2023-12-01,Calm + rising yields,0.10794094,0.00110977,0.16284534
+2023,Fixed 50/50 mix,2024-01-01,Fearful + rising yields,0.04771673,0.00157071,0.24072291
+2023,Fixed 50/50 mix,2024-02-01,Fearful + falling yields,0.06061214,0.00106623,0.15965524
+2023,Fixed 50/50 mix,2024-03-01,Fearful + falling yields,0.03820325,0.00087809,0.13480432
+2023,Fixed 50/50 mix,2024-04-01,Fearful + falling yields,0.01320593,0.00174265,0.24433754
+2023,Fixed 50/50 mix,2024-05-02,Fearful + rising yields,0.05766955,0.00134313,0.21665147
+2023,Fixed 50/50 mix,2024-06-03,Fearful + rising yields,0.02604444,0.00119341,0.17052729
+2023,Fixed 50/50 mix,2024-07-01,Fearful + rising yields,0.03703728,0.00075979,0.12084162
+2023,Fixed 50/50 mix,2024-08-01,Fearful + rising yields,0.06571064,0.0008751,0.1296626
+2023,Fixed 50/50 mix,2024-09-02,Fearful + falling yields,0.01747254,0.00175253,0.29265346
+2023,Fixed 50/50 mix,2024-10-01,Fearful + falling yields,0.03117274,0.00152497,0.22276878
+2023,Fixed 50/50 mix,2024-11-01,Calm + falling yields,-0.06737274,0.00128918,0.18500308
+2023,Fixed 50/50 mix,2024-12-02,Fearful + rising yields,-0.01460668,0.00136541,0.21087452
+2023,Fixed 50/50 mix,2025-01-01,Fearful + rising yields,0.00060843,0.00154643,0.24526348
+2023,Fixed 50/50 mix,2025-02-01,Fearful + rising yields,-0.11707553,0.00194254,0.27652323
+2023,Fixed 50/50 mix,2025-03-03,Fearful + rising yields,-0.10043317,0.00145034,0.21094498
+2023,Fixed 50/50 mix,2025-04-01,Calm + rising yields,0.06458726,0.00253573,0.39417757
+2023,Fixed 50/50 mix,2025-05-02,Calm + falling yields,0.03773891,0.00120894,0.16351841
+2023,Fixed 50/50 mix,2025-06-02,Fearful + falling yields,0.0181109,0.000781,0.12435869
+2023,Fixed 50/50 mix,2025-07-01,Fearful + rising yields,0.05444591,0.00053983,0.0810686
+2023,Fixed 50/50 mix,2025-08-01,Calm + falling yields,-0.0277035,0.00120089,0.17777069
+2023,Fixed 50/50 mix,2025-09-01,Calm + rising yields,0.01329674,0.00126286,0.16673648
+2023,Fixed 50/50 mix,2025-10-01,Calm + falling yields,-0.01171682,0.00041058,0.06453191
+2023,Fixed 50/50 mix,2025-11-03,Calm + falling yields,0.0311897,0.00109023,0.1578159
+2023,Fixed 50/50 mix,2025-12-01,Calm + falling yields,0.00525763,0.00132905,0.20021139
+2023,Fixed 50/50 mix,2026-01-01,Calm + falling yields,0.01550435,0.00098176,0.15993401
+2023,Fixed 50/50 mix,2026-02-02,Calm + rising yields,-0.04799857,0.00091231,0.15367714
+2023,Fixed 50/50 mix,2026-03-02,Fearful + rising yields,0.03235998,0.00097296,0.16019519
+2023,Fixed 50/50 mix,2026-04-01,Fearful + falling yields,-0.09916106,0.00082577,0.15958779
+2023,Fixed 50/50 mix,2026-05-04,Fearful + rising yields,0.08021817,0.00116425,0.18618815
+2023,Fixed 50/50 mix,2026-06-01,Fearful + rising yields,-0.00727884,0.00129268,0.21790867
+2023,Fixed 50/50 mix,2026-07-01,Fearful + rising yields,0.0308434,0.0007717,0.1406732
+2023,Fixed 50/50 mix,2026-08-03,Fearful + rising yields,0.02507366,0.00156574,0.25171013
+2023,Fixed 50/50 mix,2026-09-01,Calm + rising yields,-0.00364876,0.00092261,0.14260188
+2023,Fixed 50/50 mix,2026-10-01,Calm + rising yields,-0.04683545,0.00086362,0.1452532
+2023,Fixed 50/50 mix,2026-11-02,Fearful + rising yields,0.00891913,0.00121811,0.19873797
+2023,Fixed 50/50 mix,2026-12-01,Fearful + rising yields,0.06981913,0.00102766,0.16751343
+2023,Fixed 50/50 mix,2026-12-21,Fearful + rising yields,0.0194261,0.00059577,0.09117799
+2023,Learned mix,2023-02-01,Calm + rising yields,-0.06063709,0.00123343,0.19653202
+2023,Learned mix,2023-03-01,Calm + falling yields,-0.03192654,0.00119094,0.18688103
+2023,Learned mix,2023-04-03,Calm + rising yields,0.00129554,0.00139046,0.19964182
+2023,Learned mix,2023-05-02,Calm + falling yields,0.07536131,0.00144992,0.19523639
+2023,Learned mix,2023-06-01,Calm + falling yields,0.02471685,0.00109489,0.14869582
+2023,Learned mix,2023-07-03,Calm + falling yields,0.09317205,0.00135024,0.19407276
+2023,Learned mix,2023-08-01,Calm + rising yields,0.0805932,0.00185852,0.2456071
+2023,Learned mix,2023-09-01,Calm + rising yields,0.05272745,0.00112555,0.1731996
+2023,Learned mix,2023-10-03,Calm + rising yields,0.05103598,0.00154287,0.215797
+2023,Learned mix,2023-11-01,Calm + rising yields,-0.03671734,0.00218511,0.2896497
+2023,Learned mix,2023-12-01,Calm + rising yields,0.11981033,0.00116082,0.15761074
+2023,Learned mix,2024-01-01,Fearful + rising yields,0.06040255,0.00206995,0.30821243
+2023,Learned mix,2024-02-01,Fearful + falling yields,0.10699582,0.0016038,0.24335681
+2023,Learned mix,2024-03-01,Fearful + falling yields,0.01786417,0.00114835,0.18728244
+2023,Learned mix,2024-04-01,Fearful + falling yields,0.01296731,0.00174717,0.2379761
+2023,Learned mix,2024-05-02,Fearful + rising yields,0.09041804,0.00176952,0.23815186
+2023,Learned mix,2024-06-03,Fearful + rising yields,0.04853394,0.00142637,0.18785418
+2023,Learned mix,2024-07-01,Fearful + rising yields,0.03548526,0.00121095,0.16990805
+2023,Learned mix,2024-08-01,Fearful + rising yields,0.07116661,0.00133035,0.19348572
+2023,Learned mix,2024-09-02,Fearful + falling yields,0.00463036,0.00110196,0.17896295
+2023,Learned mix,2024-10-01,Fearful + falling yields,0.00880505,0.00149133,0.24898632
+2023,Learned mix,2024-11-01,Calm + falling yields,-0.0522829,0.00190797,0.27090974
+2023,Learned mix,2024-12-02,Fearful + rising yields,-0.01965976,0.0010914,0.15843142
+2023,Learned mix,2025-01-01,Fearful + rising yields,0.00518873,0.00191405,0.28686061
+2023,Learned mix,2025-02-01,Fearful + rising yields,-0.13539898,0.00177362,0.24964348
+2023,Learned mix,2025-03-03,Fearful + rising yields,-0.10816964,0.00197564,0.30377595
+2023,Learned mix,2025-04-01,Calm + rising yields,0.10014705,0.00252239,0.40280182
+2023,Learned mix,2025-05-02,Calm + falling yields,0.02775975,0.00179255,0.235684
+2023,Learned mix,2025-06-02,Fearful + falling yields,0.0460843,0.00141068,0.21102074
+2023,Learned mix,2025-07-01,Fearful + rising yields,0.05868749,0.00132014,0.18740346
+2023,Learned mix,2025-08-01,Calm + falling yields,-0.02922543,0.00193155,0.25904596
+2023,Learned mix,2025-09-01,Calm + rising yields,-0.00797799,0.00129999,0.18964049
+2023,Learned mix,2025-10-01,Calm + falling yields,-0.01492558,0.00137978,0.17030529
+2023,Learned mix,2025-11-03,Calm + falling yields,0.04431926,0.0012855,0.18335717
+2023,Learned mix,2025-12-01,Calm + falling yields,0.00207816,0.00224505,0.33970737
+2023,Learned mix,2026-01-01,Calm + falling yields,0.02277142,0.00155489,0.23800681
+2023,Learned mix,2026-02-02,Calm + rising yields,-0.06101007,0.00111525,0.1778826
+2023,Learned mix,2026-03-02,Fearful + rising yields,0.02964805,0.00161585,0.28036618
+2023,Learned mix,2026-04-01,Fearful + falling yields,-0.0923359,0.00116313,0.18181129
+2023,Learned mix,2026-05-04,Fearful + rising yields,0.1050641,0.00145577,0.22630661
+2023,Learned mix,2026-06-01,Fearful + rising yields,0.01021339,0.00142665,0.22133451
+2023,Learned mix,2026-07-01,Fearful + rising yields,0.04318677,0.0009071,0.14569276
+2023,Learned mix,2026-08-03,Fearful + rising yields,0.01751649,0.00201978,0.31263932
+2023,Learned mix,2026-09-01,Calm + rising yields,0.02977582,0.00137151,0.18992707
+2023,Learned mix,2026-10-01,Calm + rising yields,-0.03985815,0.00076889,0.15265743
+2023,Learned mix,2026-11-02,Fearful + rising yields,-0.01850994,0.001385,0.22172987
+2023,Learned mix,2026-12-01,Fearful + rising yields,0.078129,0.00170209,0.25171839
+2023,Learned mix,2026-12-21,Fearful + rising yields,0.02020049,0.00124186,0.17404899
+2023,Learned calm and fearful mixes,2023-02-01,Calm + rising yields,-0.06063709,0.00123343,0.19653202
+2023,Learned calm and fearful mixes,2023-03-01,Calm + falling yields,-0.03192654,0.00119094,0.18688103
+2023,Learned calm and fearful mixes,2023-04-03,Calm + rising yields,0.00129554,0.00139046,0.19964182
+2023,Learned calm and fearful mixes,2023-05-02,Calm + falling yields,0.07536131,0.00144992,0.19523639
+2023,Learned calm and fearful mixes,2023-06-01,Calm + falling yields,0.02471685,0.00109489,0.14869582
+2023,Learned calm and fearful mixes,2023-07-03,Calm + falling yields,0.09317205,0.00135024,0.19407276
+2023,Learned calm and fearful mixes,2023-08-01,Calm + rising yields,0.0805932,0.00185852,0.2456071
+2023,Learned calm and fearful mixes,2023-09-01,Calm + rising yields,0.05272745,0.00112555,0.1731996
+2023,Learned calm and fearful mixes,2023-10-03,Calm + rising yields,0.05103598,0.00154287,0.215797
+2023,Learned calm and fearful mixes,2023-11-01,Calm + rising yields,-0.03671734,0.00218511,0.2896497
+2023,Learned calm and fearful mixes,2023-12-01,Calm + rising yields,0.11981033,0.00116082,0.15761074
+2023,Learned calm and fearful mixes,2024-01-01,Fearful + rising yields,0.06040255,0.00206995,0.30821243
+2023,Learned calm and fearful mixes,2024-02-01,Fearful + falling yields,0.03087466,0.00454338,0.70470558
+2023,Learned calm and fearful mixes,2024-03-01,Fearful + falling yields,0.0460959,0.00040988,0.05714432
+2023,Learned calm and fearful mixes,2024-04-01,Fearful + falling yields,0.00239448,0.00100724,0.14197997
+2023,Learned calm and fearful mixes,2024-05-02,Fearful + rising yields,0.02185617,0.00048618,0.07636215
+2023,Learned calm and fearful mixes,2024-06-03,Fearful + rising yields,0.00192342,0.00036986,0.04605757
+2023,Learned calm and fearful mixes,2024-07-01,Fearful + rising yields,0.05832677,0.00043898,0.06256565
+2023,Learned calm and fearful mixes,2024-08-01,Fearful + rising yields,0.06237411,0.0005695,0.09444488
+2023,Learned calm and fearful mixes,2024-09-02,Fearful + falling yields,0.02299441,0.00048315,0.08468671
+2023,Learned calm and fearful mixes,2024-10-01,Fearful + falling yields,0.02575308,0.00026315,0.04009549
+2023,Learned calm and fearful mixes,2024-11-01,Calm + falling yields,-0.06532267,0.00460463,0.76648684
+2023,Learned calm and fearful mixes,2024-12-02,Fearful + rising yields,-0.01244708,0.00472617,0.76961838
+2023,Learned calm and fearful mixes,2025-01-01,Fearful + rising yields,-0.01360321,0.00035208,0.06228243
+2023,Learned calm and fearful mixes,2025-02-01,Fearful + rising yields,-0.13624427,0.00503441,0.80095318
+2023,Learned calm and fearful mixes,2025-03-03,Fearful + rising yields,-0.11370697,0.00125518,0.18514669
+2023,Learned calm and fearful mixes,2025-04-01,Calm + rising yields,0.10028347,0.00238597,0.38387044
+2023,Learned calm and fearful mixes,2025-05-02,Calm + falling yields,0.02775975,0.00179255,0.235684
+2023,Learned calm and fearful mixes,2025-06-02,Fearful + falling yields,0.0460843,0.00141068,0.21102074
+2023,Learned calm and fearful mixes,2025-07-01,Fearful + rising yields,0.05868749,0.00132014,0.18740346
+2023,Learned calm and fearful mixes,2025-08-01,Calm + falling yields,-0.02922543,0.00193155,0.25904596
+2023,Learned calm and fearful mixes,2025-09-01,Calm + rising yields,-0.00797799,0.00129999,0.18964049
+2023,Learned calm and fearful mixes,2025-10-01,Calm + falling yields,-0.01492558,0.00137978,0.17030529
+2023,Learned calm and fearful mixes,2025-11-03,Calm + falling yields,0.04431926,0.0012855,0.18335717
+2023,Learned calm and fearful mixes,2025-12-01,Calm + falling yields,0.00207816,0.00224505,0.33970737
+2023,Learned calm and fearful mixes,2026-01-01,Calm + falling yields,0.02277142,0.00155489,0.23800681
+2023,Learned calm and fearful mixes,2026-02-02,Calm + rising yields,-0.06101007,0.00111525,0.1778826
+2023,Learned calm and fearful mixes,2026-03-02,Fearful + rising yields,0.02472957,0.00320887,0.54843008
+2023,Learned calm and fearful mixes,2026-04-01,Fearful + falling yields,-0.10683789,0.0006279,0.09972069
+2023,Learned calm and fearful mixes,2026-05-04,Fearful + rising yields,0.06509719,0.00051221,0.08461436
+2023,Learned calm and fearful mixes,2026-06-01,Fearful + rising yields,-0.01774648,0.0005559,0.09098401
+2023,Learned calm and fearful mixes,2026-07-01,Fearful + rising yields,0.02577558,0.00020218,0.04058173
+2023,Learned calm and fearful mixes,2026-08-03,Fearful + rising yields,0.03547511,0.00062252,0.09761009
+2023,Learned calm and fearful mixes,2026-09-01,Calm + rising yields,0.01555623,0.00407135,0.68648951
+2023,Learned calm and fearful mixes,2026-10-01,Calm + rising yields,-0.04550561,0.00071239,0.14927127
+2023,Learned calm and fearful mixes,2026-11-02,Fearful + rising yields,0.01866227,0.00430423,0.71038451
+2023,Learned calm and fearful mixes,2026-12-01,Fearful + rising yields,0.07278505,0.00021819,0.04169243
+2023,Learned calm and fearful mixes,2026-12-21,Fearful + rising yields,-0.00394674,0.00014812,0.0241759
+2023,NIFTY 500 TRI,2023-02-01,Calm + rising yields,-0.04336395,0.0,0.0
+2023,NIFTY 500 TRI,2023-03-01,Calm + falling yields,-0.01152491,0.0,0.0
+2023,NIFTY 500 TRI,2023-04-03,Calm + rising yields,-0.00418253,0.0,0.0
+2023,NIFTY 500 TRI,2023-05-02,Calm + falling yields,0.0481563,0.0,0.0
+2023,NIFTY 500 TRI,2023-06-01,Calm + falling yields,0.03192159,0.0,0.0
+2023,NIFTY 500 TRI,2023-07-03,Calm + falling yields,0.05013066,0.0,0.0
+2023,NIFTY 500 TRI,2023-08-01,Calm + rising yields,0.03269245,0.0,0.0
+2023,NIFTY 500 TRI,2023-09-01,Calm + rising yields,0.00325443,0.0,0.0
+2023,NIFTY 500 TRI,2023-10-03,Calm + rising yields,0.0106714,0.0,0.0
+2023,NIFTY 500 TRI,2023-11-01,Calm + rising yields,-0.0295002,0.0,0.0
+2023,NIFTY 500 TRI,2023-12-01,Calm + rising yields,0.08344215,0.0,0.0
+2023,NIFTY 500 TRI,2024-01-01,Fearful + rising yields,0.07476724,0.0,0.0
+2023,NIFTY 500 TRI,2024-02-01,Fearful + falling yields,0.0161271,0.0,0.0
+2023,NIFTY 500 TRI,2024-03-01,Fearful + falling yields,0.03015637,0.0,0.0
+2023,NIFTY 500 TRI,2024-04-01,Fearful + falling yields,0.00717626,0.0,0.0
+2023,NIFTY 500 TRI,2024-05-02,Fearful + rising yields,0.02886056,0.0,0.0
+2023,NIFTY 500 TRI,2024-06-03,Fearful + rising yields,0.03617972,0.0,0.0
+2023,NIFTY 500 TRI,2024-07-01,Fearful + rising yields,0.04414579,0.0,0.0
+2023,NIFTY 500 TRI,2024-08-01,Fearful + rising yields,0.03516532,0.0,0.0
+2023,NIFTY 500 TRI,2024-09-02,Fearful + falling yields,0.0124687,0.0,0.0
+2023,NIFTY 500 TRI,2024-10-01,Fearful + falling yields,0.02163972,0.0,0.0
+2023,NIFTY 500 TRI,2024-11-01,Calm + falling yields,-0.05899478,0.0,0.0
+2023,NIFTY 500 TRI,2024-12-02,Fearful + rising yields,0.00110202,0.0,0.0
+2023,NIFTY 500 TRI,2025-01-01,Fearful + rising yields,-0.01542377,0.0,0.0
+2023,NIFTY 500 TRI,2025-02-01,Fearful + rising yields,-0.03923428,0.0,0.0
+2023,NIFTY 500 TRI,2025-03-03,Fearful + rising yields,-0.07715521,0.0,0.0
+2023,NIFTY 500 TRI,2025-04-01,Calm + rising yields,0.05915153,0.0,0.0
+2023,NIFTY 500 TRI,2025-05-02,Calm + falling yields,0.04455134,0.0,0.0
+2023,NIFTY 500 TRI,2025-06-02,Fearful + falling yields,0.0391302,0.0,0.0
+2023,NIFTY 500 TRI,2025-07-01,Fearful + rising yields,0.03611548,0.0,0.0
+2023,NIFTY 500 TRI,2025-08-01,Calm + falling yields,-0.03819912,0.0,0.0
+2023,NIFTY 500 TRI,2025-09-01,Calm + rising yields,0.00311446,0.0,0.0
+2023,NIFTY 500 TRI,2025-10-01,Calm + falling yields,0.00969422,0.0,0.0
+2023,NIFTY 500 TRI,2025-11-03,Calm + falling yields,0.03923934,0.0,0.0
+2023,NIFTY 500 TRI,2025-12-01,Calm + falling yields,0.0052172,0.0,0.0
+2023,NIFTY 500 TRI,2026-01-01,Calm + falling yields,-0.00053402,0.0,0.0
+2023,NIFTY 500 TRI,2026-02-02,Calm + rising yields,-0.04441644,0.0,0.0
+2023,NIFTY 500 TRI,2026-03-02,Fearful + rising yields,0.00068089,0.0,0.0
+2023,NIFTY 500 TRI,2026-04-01,Fearful + falling yields,-0.08297008,0.0,0.0
+2023,NIFTY 500 TRI,2026-05-04,Fearful + rising yields,0.09079073,0.0,0.0
+2023,NIFTY 500 TRI,2026-06-01,Fearful + rising yields,-0.01617113,0.0,0.0
+2023,NIFTY 500 TRI,2026-07-01,Fearful + rising yields,0.03216296,0.0,0.0
+2023,NIFTY 500 TRI,2026-08-03,Fearful + rising yields,0.03214221,0.0,0.0
+2023,NIFTY 500 TRI,2026-09-01,Calm + rising yields,-0.01892036,0.0,0.0
+2023,NIFTY 500 TRI,2026-10-01,Calm + rising yields,-0.06322735,0.0,0.0
+2023,NIFTY 500 TRI,2026-11-02,Fearful + rising yields,0.01804888,0.0,0.0
+2023,NIFTY 500 TRI,2026-12-01,Fearful + rising yields,0.09074861,0.0,0.0
+2023,NIFTY 500 TRI,2026-12-21,Fearful + rising yields,-0.01370343,0.0,0.0

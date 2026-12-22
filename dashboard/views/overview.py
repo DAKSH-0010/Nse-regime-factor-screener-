@@ -46,7 +46,7 @@ right.markdown(
     "#### How it was tested\n"
     "- Each month it holds 50 stocks, equally weighted, from the NIFTY 500 as it stood at the time.\n"
     "- It trades at the next day's close and pays 0.20% to 0.50% per trade.\n"
-    "- It covers only 84 months and has no out-of-sample test yet, so treat it as early evidence."
+    "- It covers only 84 months, so treat it as early evidence. The **Out of sample** page tests the idea again on later months."
 )
 
 with st.expander("See the chart's values"):

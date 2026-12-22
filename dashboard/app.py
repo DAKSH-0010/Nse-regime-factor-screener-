@@ -9,6 +9,7 @@ page = st.navigation(
         st.Page("views/screener.py", title="Screener"),
         st.Page("views/regimes.py", title="Regimes"),
         st.Page("views/robustness.py", title="Robustness"),
+        st.Page("views/out_of_sample.py", title="Out of sample"),
     ],
     position="top",
 )

@@ -1,6 +1,6 @@
-"""Step 6: write the small data files that the dashboard reads.
+"""Step 7: write the small data files that the dashboard reads.
 
-Reads:  the results of steps 1 to 5
+Reads:  the results of steps 1 to 6
 Writes: dashboard/data/
 """
 import json
@@ -27,6 +27,11 @@ def main():
         "t_alpha": "t_alpha_2f", "market_exposure": "beta_mkt", "size_exposure": "beta_smb",
         "t_size": "t_smb", "r_squared": "R2",
     }).to_csv(OUT / "factor_regression.csv", index=False)
+
+    walk_forward = pd.read_csv(RESULTS / "walk_forward_returns.csv")
+    walk_forward[walk_forward["first_test_year"] == 2023].round(8).to_csv(OUT / "walk_forward_returns.csv", index=False)
+    weights = pd.read_csv(RESULTS / "walk_forward_weights.csv")
+    weights[weights["first_test_year"] == 2023].to_csv(OUT / "walk_forward_weights.csv", index=False)
 
     # Today's scores for the screener page
     prices = pd.read_csv(INTERIM / "prices.csv.gz", index_col=0, parse_dates=True)
