@@ -50,7 +50,7 @@ Each month-end, the 50 best-scoring NIFTY 500 stocks are held in equal weight.
 
 ## Run it
 
-You need Python 3.11 or newer.
+You need Python 3.12 or newer.
 
 **Dashboard** (works straight away):
 

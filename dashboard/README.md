@@ -4,7 +4,7 @@ Does switching between momentum and low volatility by macro regime beat a simple
 
 ## Run it
 
-You need Python 3.11 or newer.
+You need Python 3.12 or newer.
 
 ```
 pip install -r requirements.txt
