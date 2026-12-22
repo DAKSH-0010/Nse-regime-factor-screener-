@@ -1,8 +1,10 @@
 # NSE regime factor screener
 
-**Does switching between momentum and low volatility by macro regime beat a simple 50/50 mix?**
+By Daksh Tyagi
 
-Not in this test. From January 2020 to December 2026, the regime-switching portfolio returned 18.7% a year after trading costs, against 20.9% for a fixed 50/50 mix. Both beat the NIFTY 500 Total Return Index (14.6%), but neither edge is statistically proven.
+I wanted to test one idea: if I hold more low volatility stocks when the market is scared, and more momentum stocks when it is calm, do I beat a simple 50/50 mix of the two?
+
+**In my test, no.** From January 2020 to December 2026, switching gave 18.7% a year after trading costs. The plain 50/50 mix gave 20.9%. Both beat the NIFTY 500 Total Return Index (14.6%), but the extra return is not statistically significant, so I don't call it proven.
 
 **[Open the live dashboard](https://jawhdcte6x9ejrrh4cjhwv.streamlit.app/)** (if it is asleep, click "Yes, get this app back up!" and wait a moment)
 
@@ -16,71 +18,70 @@ Not in this test. From January 2020 to December 2026, the regime-switching portf
 | Low volatility | 15.3% | 0.61 | -23.6% | ₹272 |
 | NIFTY 500 TRI | 14.6% | 0.52 | -31.4% | ₹259 |
 
-Three findings:
+## What I learned
 
-1. **The regime signal did not pick out falling markets.** The index rose in 33 of the 46 months labelled fearful.
-2. **Much of momentum's lead came from smaller companies.** Accounting for company size cuts its alpha from 8.1% to 3.5% a year (t = 0.90).
-3. **Free price data needs checking.** Comparing Yahoo Finance with NSE's daily files led to 1,676 corrections, including splits and demergers that looked like crashes.
+1. **My fear signal did not catch the falls.** The index went up in 33 of the 46 months it marked as fearful.
+2. **A lot of momentum's return came from smaller companies.** After accounting for size, its alpha drops from 8.1% to 3.5% a year (t = 0.90).
+3. **Free price data has mistakes.** Checking Yahoo Finance against NSE's daily files led to 1,676 corrections. Some splits and demergers were looking like crashes.
 
-The [research note](report/research-note.pdf) has the full method, results and limitations (8 pages).
+The full method, results and limitations are in my [research note](report/research-note.pdf) (7 pages).
 
 ## How it works
 
-Each month-end, the 50 best-scoring NIFTY 500 stocks are held in equal weight.
+At the end of every month I score all liquid NIFTY 500 stocks and hold the best 50 in equal weight.
 
 - **Momentum:** price change from 12 months ago to 1 month ago.
-- **Low volatility:** how little daily prices moved over the past year.
-- **Regime:** India VIX against its one-year median, and the direction of the US 10-year yield. It decides how much weight each score gets. The weights were set before any backtest was run.
-- **Trading:** at the next day's close, at 0.20% to 0.50% per trade depending on liquidity.
+- **Low volatility:** how little the daily price moved in the past year.
+- **Regime:** India VIX compared with its one-year median, and whether the US 10-year yield is rising. This decides how much weight each score gets. I fixed the weights before running any backtest.
+- **Trading:** I buy at the next day's close and pay 0.20% to 0.50% on each trade, depending on how liquid the stock is.
 
-| Step | What it does |
+| File | What it does |
 | --- | --- |
-| `src/step1_membership.py` | Rebuilds which stocks were in the NIFTY 500 each month, so failed companies are included |
-| `src/step2_prices.py` | Downloads prices, checks them against NSE's files and corrects errors |
-| `src/step3_regimes.py` | Labels each month calm or fearful, with rising or falling yields |
-| `src/step4_backtest.py` | Scores stocks, builds portfolios and runs the 26 backtests |
-| `src/step5_regression.py` | Tests how much of the return comes from the market and company size |
-| `src/step6_dashboard.py` | Writes the dashboard's data files |
+| `src/step1_membership.py` | Works out which stocks were in the NIFTY 500 each month, so companies that failed are also counted |
+| `src/step2_prices.py` | Downloads prices, checks them with NSE's files and fixes mistakes |
+| `src/step3_regimes.py` | Marks each month calm or fearful, with rising or falling yields |
+| `src/step4_backtest.py` | Scores the stocks, builds the portfolios and runs 26 backtests |
+| `src/step5_regression.py` | Checks how much return came from the market and from small companies |
+| `src/step6_dashboard.py` | Saves the data for the dashboard |
 
-## Folders
+Other folders:
 
-- `data/`: the December 2026 index list, the rebuilt monthly membership and the list of splits and demergers
-- `results/`: all 26 runs, the regression, the regime tables and the log of price corrections
-- `dashboard/`: a Streamlit app to explore the results and rank stocks
-- `report/`: the research note
-- `tests/`: checks on the rules, such as "future prices never change a score"
+- `data/`: December 2026 index list, monthly membership, splits and demergers
+- `results/`: all 26 backtests, the regression, regime tables and every price correction
+- `dashboard/`: the Streamlit app
+- `tests/`: checks on the rules, for example that future prices never change a past score
 
-## Run it
+## Run it yourself
 
 You need Python 3.12 or newer.
 
-**Dashboard** (works straight away):
+Dashboard:
 
 ```
 pip install -r dashboard/requirements.txt
 streamlit run dashboard/app.py
 ```
 
-**Tests:**
+Tests:
 
 ```
 pip install -r requirements.txt
 python -m pytest tests
 ```
 
-**Full analysis:** run the six steps in order, starting with `python src/step1_membership.py`. The first run downloads about 2,000 NSE daily files and takes around 20 minutes. Downloads are kept in `data/raw/`, so if it stops you can run the same step again and it carries on.
+Full analysis: run the six files in order, starting with `python src/step1_membership.py`. The first run downloads about 2,000 NSE files and takes around 20 minutes. If it stops, run the same step again and it continues from there.
 
-Yahoo will report some stocks as "possibly delisted". That is expected: they merged or failed, and their prices come from NSE's files instead.
+Yahoo will say some stocks are "possibly delisted". That is normal. They merged or failed, so their prices come from NSE's files.
 
-Raw prices and index levels are not included, because they belong to Yahoo Finance and NSE. Yahoo sometimes revises its history, so a fresh download may differ slightly. A full rerun on 22 December 2026 gave the same results to within 0.05 percentage points a year.
+I have not uploaded raw prices or index levels because they belong to Yahoo Finance and NSE. Yahoo sometimes changes its old data, so your numbers can be slightly different. When everything was downloaded again on 22 December 2026, the results matched to within 0.05 percentage points a year.
 
 ## Limitations
 
-- Seven years is short: each regime covers only a few separate episodes.
-- The rules were fixed in advance but not yet tested on held-back data.
-- Costs leave out taxes and the price impact of large orders.
-- Yahoo Finance is not an official source, so small errors may remain.
+- Seven years is a short period, and each regime has only a few separate episodes.
+- I fixed the rules first, but I have not tested them on data kept aside.
+- Taxes and the price impact of big orders are not included.
+- Yahoo is not an official source, so small errors can still be there.
 
-Next: value and quality factors, and walk-forward testing.
+Next I want to add value and quality, and do walk-forward testing.
 
 This is a research project, not investment advice.

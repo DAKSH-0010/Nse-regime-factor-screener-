@@ -1,6 +1,6 @@
-# NIFTY 500 factor dashboard
+# My NIFTY 500 factor dashboard
 
-Does switching between momentum and low volatility by macro regime beat a simple 50/50 mix? This dashboard shows the answer and lets you test it.
+I made this to show the result of my backtest: does switching between momentum and low volatility beat a simple 50/50 mix? You can also change the settings and check it yourself.
 
 ## Run it
 
@@ -26,4 +26,4 @@ streamlit run app.py
 - `data/` holds the backtest's results and the stock scores.
 - `tests/` checks the pages. Run it with `pip install pytest` and `python -m pytest`.
 
-The data is a fixed snapshot to 21 December 2026. The rankings are research, not investment advice.
+The data stops at 21 December 2026 and does not update daily. The rankings are for research, not investment advice.
